@@ -1,7 +1,6 @@
 ![Title page]/
 
-
-(https://www.mobygames.com/game/amiga/battleship_/screenshots/gameShotId,896205/)
+![](https://www.mobygames.com/game/amiga/battleship_/screenshots/gameShotId,896205/)
 
 
 This user interface shows
