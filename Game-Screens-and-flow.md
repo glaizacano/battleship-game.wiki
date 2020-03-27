@@ -7,7 +7,7 @@ This page is to show the basic screens of the game and how a player can get betw
 
 
 ![Main menu](https://www.mobygames.com/images/shots/l/171200-battleship-atari-st-screenshot-main-menu.png)
-* This is the Main menu and options screen. Players can choose to start 1 player game with computer, start 2 player game with another player, and start multi player game with a remote player. Salvo fire on tab indicates whether player want to enable salvo fire. By enabling salvo fire, players can fire their shots all at the same time.
+* This is the Main menu and options screen. Players can choose to start 1 player game with computer, start 2 player game with another player, and start multi player game with a remote player. Salvo fire on tab indicates whether player want to enable salvo fire or not. By enabling salvo fire, players can fire their shots all at the same time.
 
 
 
