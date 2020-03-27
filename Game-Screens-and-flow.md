@@ -1,4 +1,4 @@
 This page is to show the basic screens of the game and how a player can get between each.
 
-![Loading page](https://www.mobygames.com/game/atari-st/battleship_/screenshots/gameShotId,171199/)
+![loading screen](https://www.mobygames.com/images/shots/l/171199-battleship-atari-st-screenshot-loading-screen.png)
 * Displays the Loading page
