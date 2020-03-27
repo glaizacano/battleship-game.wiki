@@ -18,6 +18,7 @@ BLACK coordinates mark where the player has fired and HIT the enemy
 
 ### Right
 Ship represent the integrity of enemy ships. Light shade for untouched, Dark shade for hit, and S.O.S. for sunk.
+
 ![enemy ship sunk](https://www.mobygames.com/images/shots/l/252840-battleship-commodore-64-screenshot-destroyed-one-of-the-computer.png)
 
 # Rules
