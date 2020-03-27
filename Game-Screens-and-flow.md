@@ -15,6 +15,9 @@ This page is to show the basic screens of the game and how a player can get betw
 * This is in-game screen of 2 player game. The screen shows the initial step for placing player 1's ships. 
 
 
+![High scores](https://www.mobygames.com/images/shots/l/118797-battleship-zx-spectrum-screenshot-high-scores.png)
+* Score rank. Sorted by the player who achieved the highest scores top to bottom.
+
 
 ![player 2's turn](https://www.mobygames.com/images/shots/l/171211-battleship-atari-st-screenshot-diagonal-placement-is-a-way.png)
 * The screen shows the ship placement from player 2.
