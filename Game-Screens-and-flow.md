@@ -1,4 +1,5 @@
-![player 2's turn](https://www.mobygames.com/images/shots/l/171211-battleship-atari-st-screenshot-diagonal-placement-is-a-way.png)This page is to show the basic screens of the game and how a player can get between each.
+![player 2's turn](https://www.mobygames.com/images/shots/l/171211-battleship-atari-st-screenshot-diagonal-placement-is-a-way.png)
+* This page is to show the basic screens of the game and how a player can get between each.
 
 
 ![loading screen](https://www.mobygames.com/images/shots/l/171199-battleship-atari-st-screenshot-loading-screen.png)
