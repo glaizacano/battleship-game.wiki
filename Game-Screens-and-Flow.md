@@ -1,12 +1,12 @@
 This page is to show the basic screens of the game and how a player can get between each.
 
 
-![loading screen](https://www.mobygames.com/images/shots/l/171199-battleship-atari-st-screenshot-loading-screen.png)
+![Loading Screen](https://www.mobygames.com/images/shots/l/171199-battleship-atari-st-screenshot-loading-screen.png)
 * Displays the Loading screen
 
 
 
-![Main menu](https://www.mobygames.com/images/shots/l/171200-battleship-atari-st-screenshot-main-menu.png)
+![Main Menu](https://www.mobygames.com/images/shots/l/171200-battleship-atari-st-screenshot-main-menu.png)
 * This is the Main menu and options screen. Players can choose to start 1 player game with computer, start 2 player game with another player, and start multi player game with a remote player. Salvo fire on tab indicates whether player want to enable salvo fire or not. By enabling salvo fire, players can fire their shots all at the same time.
 
 
@@ -16,7 +16,7 @@ This page is to show the basic screens of the game and how a player can get betw
 
 
 
-![game over](https://www.mobygames.com/images/shots/l/171208-battleship-atari-st-screenshot-game-over.png)
+![Game over](https://www.mobygames.com/images/shots/l/171208-battleship-atari-st-screenshot-game-over.png)
 * This screen shows the game is over now. The player who lost all of their fleets lose the game.
 
 
@@ -26,9 +26,9 @@ This page is to show the basic screens of the game and how a player can get betw
 
 
 
-![Victory parade](https://www.mobygames.com/images/shots/l/171210-battleship-atari-st-screenshot-sunk-ships-miraculously-return.png)
+![Victory Parade](https://www.mobygames.com/images/shots/l/171210-battleship-atari-st-screenshot-sunk-ships-miraculously-return.png)
 * The victory parade from the winner. Sunk ships miraculously return for the victory parade.
 
 
-![High scores](https://www.mobygames.com/images/shots/l/118797-battleship-zx-spectrum-screenshot-high-scores.png)
+![High Scores](https://www.mobygames.com/images/shots/l/118797-battleship-zx-spectrum-screenshot-high-scores.png)
 * Score rank. Sorted by the player who achieved the highest scores top to bottom.
