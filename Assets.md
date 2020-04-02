@@ -2,7 +2,7 @@
 * Game logo/title
 * Home screen menu buttons
 * Game Over screen menu buttons
-* Grids with columns (numbers) and rows (alphabet letters) labels
+* Grids with columns (numbers) and rows (alphabetical letters) labels
 * Aircraft Carrier
 * Battleship
 * Submarine
