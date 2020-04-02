@@ -13,6 +13,6 @@
 * Background music
 * Hit (explosion sound)
 * Miss (water splash sound)
-* Sink (ship sinking sound)
+* Sink (sinking ship sound)
 * Game Over (Victory)
 * Game Over (Defeat)
