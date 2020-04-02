@@ -1,1 +1,0 @@
-_**Battleship**_ is strategic naval combat guessing board game for two players where the objective is to destroy the opponent's fleet of ships before they sink yours. The first player to sink all of their opponent's ships wins the game.
